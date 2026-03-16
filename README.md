@@ -1,9 +1,1 @@
-# migration-py
-Schema Migration - versioned database schema migration engine
-
-Zero-dependency Python CLI tool.
-
-## Usage
-```bash
-python3 migration.py
-```
+# migration-py\n\nZero-dependency Python CLI.\n\n```bash\npython3 migration.py\n```\n
